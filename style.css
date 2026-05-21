@@ -173,6 +173,18 @@ footer {
     font-size: 14px;
 }
 
+footer p {
+    display: inline;
+    margin-right: 15px; 
+}
+
+footer a :hover {
+   
+    color: gold;
+    
+    
+}
+
 #fotos {
     padding: 60px 20px;
     text-align: center;
@@ -251,4 +263,57 @@ p {
     font-size: 14px; 
     color: #888; 
     padding-top: 10px;
+}
+@media (max-width: 600px) {
+   
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 2%;
+    }
+
+    header .logo {
+        font-size: 22px;
+    }
+
+    header nav {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    header nav a {
+        font-size: 14px;
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+        padding: 0 10px;
+    }
+
+    .hero p {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    .container-servicos {
+        padding: 0 10px;
+    }
+
+    .card {
+        width: 100%; 
+        min-width: 100%;
+        margin-bottom: 15px;
+        padding: 20px;
+    }
+
+    #fotos img {
+        width: 260px; 
+    }
+    
+    #fotos h3 {
+        font-size: 18px;
+        margin-left: 15px;
+    }
 }
